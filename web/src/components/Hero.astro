@@ -32,8 +32,7 @@
     <dl class="snap reveal" aria-label="At a glance">
       <div><dt>Role</dt><dd>UX UI (Product) Designer<small>UX of AI · AI Experiences</small></dd></div>
       <div><dt>Experience</dt><dd>5+ years<small>UX UI and graphic design</small></dd></div>
-      <div><dt>Currently</dt><dd>Growgene Tech Solutions<small>Zaper and YellowZap, since 2023</small></dd></div>
-      <div><dt>Based in</dt><dd>Dubai, UAE<small>BSc in Information Technology</small></dd></div>
+      <div><dt>AI shipped</dt><dd>4 live AI features<small>Voice, face, attendance, safety talks</small></dd></div>
     </dl>
   </div>
 </section>
@@ -82,7 +81,7 @@
   .hero__photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; transform: rotate(2deg); border: 6px solid var(--card); box-shadow: 0 30px 60px -30px rgba(0,0,0,0.45); }
 
   /* the recruiter's at-a-glance row */
-  .snap { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: clamp(48px, 6vw, 80px) 0 0; padding: 0; border-top: 1.5px solid var(--ink); }
+  .snap { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: clamp(48px, 6vw, 80px) 0 0; padding: 0; border-top: 1.5px solid var(--ink); }
   .snap > div { padding: 18px 20px 4px 0; display: grid; gap: 6px; align-content: start; }
   .snap > div:not(:first-child) { padding-left: 20px; border-left: 1px solid var(--rule-strong); }
   .snap dt { font-family: var(--f-mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--fg-3); }
@@ -92,12 +91,11 @@
   @media (max-width: 960px) {
     .hero__grid { grid-template-columns: minmax(0, 1fr); }
     .hero__photo { margin: 8px auto 0 0; width: min(72%, 300px); }
-    .snap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .snap > div:nth-child(odd) { padding-left: 0; border-left: 0; }
-    .snap > div:nth-child(n+3) { border-top: 1px solid var(--rule-strong); margin-top: 14px; }
   }
-  @media (max-width: 480px) {
-    .snap > div { padding-right: 10px; }
-    .snap > div:nth-child(even) { padding-left: 14px; }
+  /* phones: the three facts stack, one per row */
+  @media (max-width: 640px) {
+    .snap { grid-template-columns: minmax(0, 1fr); }
+    .snap > div, .snap > div:not(:first-child) { padding: 14px 0 12px; border-left: 0; }
+    .snap > div + div { border-top: 1px solid var(--rule-strong); }
   }
 </style>
